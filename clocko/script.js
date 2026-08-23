@@ -1,7 +1,7 @@
 /////////////
 // IMPORTS //
 /////////////
-
+dayjs.locale('fr');
 dayjs.extend(window.dayjs_plugin_utc);
 dayjs.extend(window.dayjs_plugin_timezone);
 dayjs.extend(window.dayjs_plugin_advancedFormat);
@@ -38,7 +38,7 @@ const line1TextTransform = urlParams.get("line1TextTransform") || "none";
 const line1TextAlignment = urlParams.get("line1TextAlignment") || "center";
 
 const enableLine2 = GetBooleanParam("enableLine2", true);
-const line2Format = urlParams.get("line2Format") || "ddd, MMM D";
+const line2Format = urlParams.get("line2Format") || ""dddd D MMMM";
 const line2FontSize = GetIntParam("line2FontSize", 40);
 const line2FontWeight = urlParams.get("line2FontWeight") || "400";
 const line2FontColor = urlParams.get("line2FontColor") || "#ffffff";
